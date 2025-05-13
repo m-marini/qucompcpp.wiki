@@ -1,4 +1,4 @@
-## Dependenies installation
+## Dependencies installation
 
 Install `cmake`
 
@@ -20,7 +20,7 @@ cmake ../src
 cmake --build .
 ```
 
-# Run the executable
+## Run the executable
 
 The `qucomp` executable load the qunatum circuit from command line or from standard input.
 
@@ -69,3 +69,7 @@ ccnot(3,1,2)
 cnot(2,1)
 cnot(1,0)
 ```
+
+---
+
+_Release 0.1.0_
