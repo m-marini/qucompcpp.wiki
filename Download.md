@@ -1,4 +1,4 @@
-### Install application
+### Executable file
 
 The latest available release is `0.1.0`
 
