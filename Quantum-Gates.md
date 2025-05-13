@@ -8,10 +8,12 @@ The available gates are:
 - `z(<bit>)`: the z gate for the given bit
 - `s(<bit>)`: the s gate for the given bit
 - `t(<bit>)`: the t gate for the given bit
+- `cnot(<data_bit>, <control_bit>)`: the control not gate 
+- `swap(<bit_1>, <bit_21>)`: the swap gate 
 - `ccnot(<data_bit>, <control_bit1>, <control_bit2>)`: the control-control not (Toffoli) gate 
 
 E.g.
-The circuit half adder
+The half adder circuit
 ```
 In 0 ---c---c-----------c--- Out 0
         |   |           |
