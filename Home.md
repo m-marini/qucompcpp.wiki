@@ -1,8 +1,26 @@
 **Qucompcpp** is a C++ quantum computing emulator.
 
-The executable file for linux are available in [[Download|Download]]
+## Install on Linux
 
-## Dependencies installation
+Download the single executable file from [[Download|Download]].
+
+From shell run
+
+```
+qucomp -h
+```
+
+## Install on Windows
+
+Download the zip from [[Download|Download]] and extract in a directory.
+
+From command line prompt run
+
+```
+qucomp.exe -h
+```
+
+## Building dependencies installation
 
 Install `cmake`
 
