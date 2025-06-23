@@ -47,4 +47,4 @@ cmake --build .
 The syntax of qu langauage is in [Qu Language](https://github.com/m-marini/qucomp/wiki/Qu-Language)
 
 ---
-_Release 0.3.0
+_Release 0.3.0_
